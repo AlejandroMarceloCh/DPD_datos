@@ -1,0 +1,7 @@
+playwright
+pandas
+h3
+osmnx
+geopy
+beautifulsoup4
+lxml

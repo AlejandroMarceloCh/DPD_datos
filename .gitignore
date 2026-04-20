@@ -1,0 +1,20 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Data raw (se regenera corriendo el pipeline)
+data/raw/
+
+# OSMnx cache
+cache/
+
+# macOS
+.DS_Store
+
+# R
+.Rhistory
+
+# CSVs sueltos en raíz
+*.csv
